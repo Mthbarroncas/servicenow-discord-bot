@@ -1,0 +1,23 @@
+# Arquivos compilados e dependências do Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+log/
+logs/
+*.log
+
+# Arquivos sensíveis do Docker e chaves
+.env
+docker-compose.override.yml
+
+# Arquivos de IDEs (VS Code, IntelliJ, Eclipse)
+.vscode/
+.idea/
+*.iws
+*.iml
+*.classpath
+*.project
+*.settings/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

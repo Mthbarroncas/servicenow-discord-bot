@@ -1,0 +1,13 @@
+services:
+  discord-bot:
+    build: .
+    container_name: servicenow-discord-bot
+    restart: always
+    environment:
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN}
+      IA_API_KEY: ${IA_API_KEY}
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
